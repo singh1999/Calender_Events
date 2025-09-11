@@ -9,7 +9,7 @@ export const CardSkeleton = () => {
   return (
     <StyledEventCard>
       <CardMedia>
-        <Skeleton variant="rectangular" height={180} />
+        <Skeleton variant="rectangular" height={300} />
       </CardMedia>
       <StyledCardContent>
         <Skeleton variant="text" width="60%" height={32} />
